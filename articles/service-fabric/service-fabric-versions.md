@@ -211,40 +211,40 @@ Service Fabric supports .NET LTS versions through their [end of life](https://do
 
 ## Service Fabric Application Compatibility with .NET vNext
 
-This policy explains when and how Service Fabric (SF) will confirm support for customer applications targeting a new major .NET release.
+This policy explains when and how Service Fabric will confirm support for customer applications targeting a new major .NET release.
 
-With the first SF release after .NET GAs SF will validate applications targeting the new .NET release against a candidate SF SDK and Runtime baseline. SF will publish an application compatibility statement identifying:
-- The minimum supported SF SDK and Runtime versions
+With the first Service Fabric release after .NET General Availability Service Fabric will validate applications targeting the new .NET release against a candidate Service Fabric SDK and Runtime baseline. Service Fabric will publish an application compatibility statement identifying:
+- The minimum supported Service Fabric SDK and Runtime versions
 - The supported operating systems and architectures
 - Known limitations or required migration steps
 
-If validation identifies a blocking issue, rather than claim support  SF will publish
-- The affected scope and a revised target date and SF version
+If validation identifies a blocking issue, rather than claim support Service Fabric will publish
+- The affected scope and a revised target date and Service Fabric version
 - Any available workaround
 
-### Supported SF Baseline
+### Supported Service Fabric Baseline
 
-SF will publish a minimum supported SF SDK and Runtime baseline for each supported .NET major release. Customers using an earlier SF version must upgrade to the published baseline before moving their application to the new .NET target framework.
+Service Fabric will publish a minimum supported Service Fabric SDK and Runtime baseline for each supported .NET major release. Customers using an earlier Service Fabric version must upgrade to the published baseline before moving their application to the new .NET target framework.
 
-SF does not validate every historical SDK and Runtime combination. Older combinations are unsupported for the new application target framework unless SF explicitly identifies them as supported.
+Service Fabric does not validate every historical SDK and Runtime combination. Older combinations are unsupported for the new application target framework unless Service Fabric explicitly identifies them as supported.
 
-An application targeting a new .NET release may use an existing compatible SF SDK asset. Customers do not need to wait for an SF SDK asset targeting the same .NET version when SF has validated and published support using an existing asset.
+An application targeting a new .NET release may use an existing compatible Service Fabric SDK asset. Customers do not need to wait for an Service Fabric SDK asset targeting the same .NET version when Service Fabric has validated and published support using an existing asset.
 
 ### Customer Responsibilities
 
-SF application compatibility does not guarantee that all customer code or dependencies are compatible with the new .NET release.
+Service Fabric application compatibility does not guarantee that all customer code or dependencies are compatible with the new .NET release.
 
 Customers are responsible for:
-- Validating their application code and non-SF dependencies.
+- Validating their application code and non Service Fabric dependencies.
 - Reviewing applicable .NET breaking changes.
-- Upgrading to the published minimum SF SDK and Runtime baseline.
-- Remaining current on supported .NET and SF servicing updates.
+- Upgrading to the published minimum Service Fabric SDK and Runtime baseline.
+- Remaining current on supported .NET and Service Fabric servicing updates.
 - Meeting the published operating-system and architecture requirements.
 - Running application-specific functional, performance, and operational tests
 
 ### Support Lifecycle
 
-Support begins when SF publishes an application compatibility statement and ends no later than Microsoft's end-of-support date for that .NET release. Microsoft's published .NET support policy defines the applicable lifecycle and servicing requirements.
+Support begins when Service Fabric publishes an application compatibility statement and ends no later than Microsoft's end-of-support date for that .NET release. Microsoft's published .NET support policy defines the applicable lifecycle and servicing requirements.
 
 ## Service Fabric version name and number reference
 The following table lists the version names of Service Fabric and their corresponding version numbers.
