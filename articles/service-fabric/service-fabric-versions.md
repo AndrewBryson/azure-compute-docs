@@ -238,9 +238,6 @@ Customers are responsible for:
 - Validating their application code and non Service Fabric dependencies.
 - Reviewing applicable .NET breaking changes.
 - Upgrading to the published minimum Service Fabric SDK and Runtime baseline.
-- Remaining current on supported .NET and Service Fabric servicing updates.
-- Meeting the published operating-system and architecture requirements.
-- Running application-specific functional, performance, and operational tests
 
 ### Support Lifecycle
 
