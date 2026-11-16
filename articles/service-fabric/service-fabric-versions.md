@@ -235,7 +235,7 @@ An application targeting a new .NET release may use an existing compatible Servi
 Service Fabric application compatibility does not guarantee that all customer code or dependencies are compatible with the new .NET release.
 
 Customers are responsible for:
-- Upgrade to the published minimum Service Fabric Runtime baseline first, then upgrade to the Service Fabric SDK.
+- Upgrading to the published minimum Service Fabric Runtime baseline first, then upgrading to the Service Fabric SDK.
 - Validating their application code and non Service Fabric dependencies.
 - Reviewing applicable .NET breaking changes.
 
