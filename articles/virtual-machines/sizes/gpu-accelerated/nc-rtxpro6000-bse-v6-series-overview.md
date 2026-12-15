@@ -32,9 +32,9 @@ For information on installing NVIDIA GPU drivers on N-series VMs (including NCv6
 | --- | --- | 
 | Windows | •	Windows 11 26H2 (including all supported Windows 11 releases up to 26H2. Windows Enterprise multi-session not supported). | 
 | Windows Server | •	Windows Server 2025 <br> •	Windows Server 2022| 
-| Ubuntu | •	Ubuntu 26.04 LTS <br> •	Ubuntu 24.04 LTS <br> •	Ubuntu 22.04 LTS <br> •	Ubuntu 20.04 LTS| 
+| Ubuntu | •	Ubuntu 26.04 LTS <br> •	Ubuntu 24.04 LTS <br> •	Ubuntu 22.04 LTS | 
 | Red Hat Enterprise Linux (RHEL) | •	RHEL 10.2 <br> •	RHEL 9.8| 
-| SUSE Linux Enterprise Server |• SUSE Linux Enterprise Server 16.0 | 
+| SUSE Linux Enterprise Server |• SUSE Linux Enterprise Server 15.6 | 
 
 ## HPC Image
 If you would like to create an NCv6-series VM using an [HPC image](/azure/virtual-machines/azure-hpc-vm-images), please use the following commands and replace the vmname, username, resourcegroup, and VM size inputs as necessary: 
