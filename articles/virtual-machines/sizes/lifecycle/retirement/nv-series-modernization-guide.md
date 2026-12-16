@@ -1,12 +1,12 @@
 ---
 title: NV series modernization guide
 description: NV series modernization guide
-author: akashdubey-ms
+author: chiefabel7
 ms.service: azure-virtual-machines
 ms.subservice: sizes
 ms.topic: concept-article
 ms.date: 02/27/2023
-ms.author: akashdubey
+ms.author: abelw
 # Customer intent: As a cloud administrator, I want to migrate retired GPU virtual machines to newer NV series, so that I can leverage improved performance and cost efficiency for my graphics-intensive workloads.
 ---
 # NV series modernization guide

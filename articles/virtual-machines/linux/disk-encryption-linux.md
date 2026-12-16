@@ -1,12 +1,12 @@
 ---
 title: Azure Disk Encryption scenarios on Linux VMs
 description: This article provides instructions on enabling Microsoft Azure Disk Encryption for Linux VMs for various scenarios.
-author: msmbaldwin
+author: kaza-sriram
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.collection: linux
 ms.topic: concept-article
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.date: 07/14/2026
 ai-usage: ai-assisted
 ms.custom: devx-track-azurepowershell, linux-related-content, devx-track-azurecli

@@ -1,12 +1,12 @@
 ---
 title: Azure Disk Encryption sample scripts
 description: This article is the appendix for Microsoft Azure Disk Encryption for Linux VMs.
-author: msmbaldwin
+author: kaza-sriram
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.collection: linux
 ms.topic: how-to
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.date: 07/14/2026
 ai-usage: ai-assisted
 ms.custom:

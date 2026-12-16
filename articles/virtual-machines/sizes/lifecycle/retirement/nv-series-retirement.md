@@ -1,12 +1,12 @@
 ---
 title: NV series retirement
 description: NV series retirement starting September 6, 2023
-author: akashdubey-ms
+author: chiefabel7
 ms.service: azure-virtual-machines
 ms.subservice: sizes
 ms.topic: concept-article
 ms.date: 09/25/2026
-ms.author: akashdubey
+ms.author: abelw
 # Customer intent: "As a cloud administrator managing virtual machines, I want to migrate my NV and NV_Promo series VMs before the retirement date, so that I can ensure continuous operation of my graphics workloads without service disruption."
 ---
 # Modernize your NV and NV_Promo series virtual machines by September 6, 2023
