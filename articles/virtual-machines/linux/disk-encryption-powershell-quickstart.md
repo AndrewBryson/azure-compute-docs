@@ -1,8 +1,8 @@
 ---
 title: Create and encrypt a Linux VM with Azure PowerShell
 description: In this quickstart, you learn how to use Azure PowerShell to create and encrypt a Linux virtual machine.
-author: msmbaldwin
-ms.author: mbaldwin
+author: kaza-sriram
+ms.author: prkazasr
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.collection: linux
