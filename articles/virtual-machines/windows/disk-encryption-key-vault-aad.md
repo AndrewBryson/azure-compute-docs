@@ -1,11 +1,11 @@
 ---
 title: Create a key vault for ADE with Microsoft Entra ID
 description: In this article, learn how to create and configure a key vault for Azure Disk Encryption with Microsoft Entra ID.
-author: msmbaldwin
+author: kaza-sriram
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.topic: how-to
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.date: 07/14/2026
 ai-usage: ai-assisted
 ms.custom: devx-track-azurecli, devx-track-azurepowershell, has-azure-ad-ps-ref

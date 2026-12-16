@@ -1,12 +1,12 @@
 ---
 title: Azure Disk Encryption troubleshooting guide
 description: This article provides troubleshooting tips for Microsoft Azure Disk Encryption for Windows VMs.
-author: msmbaldwin
+author: kaza-sriram
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.collection: windows
 ms.topic: troubleshooting
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.date: 07/14/2026
 ai-usage: ai-assisted
 # Customer intent: "As an IT professional, I want to troubleshoot Azure Disk Encryption problems for Windows VMs, so that I can ensure proper encryption and compliance for my organization's data security requirements."

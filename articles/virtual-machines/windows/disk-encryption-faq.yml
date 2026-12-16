@@ -2,12 +2,12 @@
 metadata:
   title: FAQ - Azure Disk Encryption for Windows VMs
   description: This article provides answers to frequently asked questions about Microsoft Azure Disk Encryption for Windows IaaS VMs.
-  author: msmbaldwin
+  author: kaza-sriram
   ms.service: azure-virtual-machines
   ms.subservice: security
   ms.collection: windows
   ms.topic: faq
-  ms.author: mbaldwin
+  ms.author: prkazasr
   ms.date: 02/20/2024
 title: Azure Disk Encryption for Windows virtual machines FAQ
 summary: |

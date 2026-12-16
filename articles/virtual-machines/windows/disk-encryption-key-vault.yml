@@ -3,8 +3,8 @@
 metadata:
   title: Creating and configuring a key vault for Azure Disk Encryption on a Windows VM
   description: This article provides steps for creating and configuring a key vault for use with Azure Disk Encryption on a Windows VM.
-  author: msmbaldwin
-  ms.author: mbaldwin
+  author: kaza-sriram
+  ms.author: prkazasr
   ms.date: 02/20/2024
   ms.service: azure-virtual-machines
   ms.subservice: security
