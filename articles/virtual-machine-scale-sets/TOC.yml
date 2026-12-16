@@ -307,6 +307,8 @@
   - name: Monitor virtual machines
     href: ../virtual-machines/monitor-vm.md
     maintainContext: true
+  - name: Configure monitoring for Flexible scale sets
+    href: flexible-virtual-machine-scale-sets-monitor-azure-monitor-agent.md
   - name: VM insights
     href: /azure/azure-monitor/vm/vminsights-overview
     maintainContext: true
