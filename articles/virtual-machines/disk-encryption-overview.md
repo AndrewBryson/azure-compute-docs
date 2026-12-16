@@ -1,10 +1,10 @@
 ---
 title: Overview of managed disk encryption options
 description: Compare Azure managed disk encryption options, including server-side encryption, encryption at host, Azure Disk Encryption, and confidential disk encryption.
-author: msmbaldwin
+author: kaza-sriram
 ms.date: 09/11/2026
 ms.topic: concept-article
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.custom: references_regions

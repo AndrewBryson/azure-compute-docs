@@ -1,11 +1,11 @@
 ---
 title: Azure Disk Encryption with Microsoft Entra ID (previous release)
 description: This article provides prerequisites for using Microsoft Azure Disk Encryption for IaaS VMs.
-author: msmbaldwin
+author: kaza-sriram
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.topic: concept-article
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.date: 07/14/2026
 ai-usage: ai-assisted
 # Customer intent: As an IT admin managing IaaS VMs, I want to understand the prerequisites for using the previous release of disk encryption, so that I can enable and maintain encryption effectively without running into compatibility problems.

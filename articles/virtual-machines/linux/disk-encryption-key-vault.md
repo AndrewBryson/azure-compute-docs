@@ -5,8 +5,8 @@ ms.service: azure-virtual-machines
 ms.collection: linux
 ms.subservice: security
 ms.topic: concept-article
-author: msmbaldwin
-ms.author: mbaldwin
+author: kaza-sriram
+ms.author: prkazasr
 ms.date: 07/14/2026
 ai-usage: ai-assisted
 ms.custom: devx-track-azurecli, devx-track-azurepowershell, linux-related-content

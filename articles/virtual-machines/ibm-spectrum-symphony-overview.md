@@ -1,8 +1,8 @@
 ---
 title: What is IBM Spectrum Symphony on Azure?
 description: Learn how IBM Spectrum Symphony integrates with Azure Compute Fleet to extend enterprise HPC workload orchestration to Azure compute capacity.
-author: rayoef
-ms.author: rayoflores
+author: kaza-sriram
+ms.author: prkazasr
 ms.service: azure-virtual-machines
 ms.subservice: hpc
 ms.topic: overview

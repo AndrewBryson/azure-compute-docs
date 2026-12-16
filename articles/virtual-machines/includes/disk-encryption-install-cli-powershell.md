@@ -2,11 +2,11 @@
 title: include file
 description: include file
 services: virtual-machines
-author: msmbaldwin
+author: kaza-sriram
 ms.service: azure-virtual-machines
 ms.topic: include
 ms.date: 07/14/2026
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.custom: include file, devx-track-azurepowershell
 ai-usage: ai-assisted
 # Customer intent: "As a systems administrator, I want to enable and configure Azure Disk Encryption using either the Azure CLI or PowerShell, so that I can ensure the security and compliance of my virtual machine data."

@@ -1,13 +1,13 @@
 ---
 title: Azure Disk Encryption with Microsoft Entra app prerequisites (previous release)
 description: This article provides supplements to Azure Disk Encryption for Linux VMs with extra requirements and prerequisites for Azure Disk Encryption with Microsoft Entra ID.
-author: msmbaldwin
+author: kaza-sriram
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.custom: linux-related-content
 ms.collection: linux
 ms.topic: concept-article
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.date: 07/14/2026
 ai-usage: ai-assisted
 # Customer intent: As a cloud administrator, I want to understand the prerequisites for enabling Azure Disk Encryption with Microsoft Entra ID on Linux VMs, so that I can successfully configure and secure my virtual machines without encountering errors during the encryption process.

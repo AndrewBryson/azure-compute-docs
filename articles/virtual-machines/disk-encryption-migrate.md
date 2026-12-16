@@ -1,10 +1,10 @@
 ---
 title: Migrate from Azure Disk Encryption to encryption at host
 description: Learn how to migrate Azure virtual machines from Azure Disk Encryption to encryption at host by creating new disks and VMs.
-author: msmbaldwin
+author: kaza-sriram
 ms.date: 07/14/2026
 ms.topic: how-to
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.custom: references_regions

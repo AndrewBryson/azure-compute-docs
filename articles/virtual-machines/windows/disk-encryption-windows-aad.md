@@ -1,12 +1,12 @@
 ---
 title: Enable Azure Disk Encryption with Microsoft Entra ID for Windows VMs (previous release)
 description: This article provides instructions on enabling Microsoft Azure Disk Encryption for Windows IaaS VMs.
-author: msmbaldwin
+author: kaza-sriram
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.collection: windows
 ms.topic: how-to
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.date: 07/14/2026
 ai-usage: ai-assisted
 ms.custom: devx-track-azurepowershell, devx-track-azurecli

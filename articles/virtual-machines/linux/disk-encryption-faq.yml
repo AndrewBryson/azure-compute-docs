@@ -2,12 +2,12 @@
 metadata:
   title: FAQ - Azure Disk Encryption for Linux VMs
   description: This article provides answers to frequently asked questions about Microsoft Azure Disk Encryption for Linux IaaS VMs.
-  author: msmbaldwin
+  author: kaza-sriram
   ms.service: azure-virtual-machines
   ms.collection: linux
   ms.subservice: security
   ms.topic: faq
-  ms.author: mbaldwin
+  ms.author: prkazasr
   ms.date: 08/06/2024
 title: Azure Disk Encryption for Linux virtual machines FAQ
 summary: |

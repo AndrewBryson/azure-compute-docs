@@ -2,13 +2,13 @@
 title: Azure Key Vault VM extension for Windows
 description: Learn how to deploy an agent for automatic refresh of Azure Key Vault secrets on virtual machines with a virtual machine extension.
 services: virtual-machines
-author: msmbaldwin
+author: GabstaMSFT
 ms.service: azure-virtual-machines
 ms.subservice: extensions
 ms.collection: windows
 ms.topic: how-to
 ms.date: 08/24/2026
-ms.author: mbaldwin
+ms.author: gabsta
 ms.custom: devx-track-azurepowershell, devx-track-azurecli
 ai-usage: ai-assisted
 # Customer intent: "As a cloud administrator managing virtual machines, I want to deploy an Azure Key Vault extension for automatic certificate refresh, so that I can ensure my VM's certificates are up to date without manual intervention."

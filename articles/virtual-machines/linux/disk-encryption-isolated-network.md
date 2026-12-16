@@ -1,13 +1,13 @@
 ---
 title: Azure Disk Encryption on an isolated network
 description: In this article, learn about troubleshooting tips for Microsoft Azure Disk Encryption on Linux VMs.
-author: msmbaldwin
+author: kaza-sriram
 ms.service: azure-virtual-machines
 ms.subservice: security
 ms.custom: linux-related-content
 ms.collection: linux
 ms.topic: concept-article
-ms.author: mbaldwin
+ms.author: prkazasr
 ms.date: 07/14/2026
 ai-usage: ai-assisted
 # Customer intent: As a Linux system administrator managing isolated virtual machines, I want to troubleshoot Azure Disk Encryption installation problems, so that I can ensure proper package management and network configurations for successful encryption in a secure environment.
