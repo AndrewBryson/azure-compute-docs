@@ -5,7 +5,7 @@ summary: Azure Service Fabric is a distributed systems platform that makes it ea
 
 metadata:
   ms.service: azure-service-fabric
-  ms.author: akashdubey
+  ms.author: diberry
   ms.topic: landing-page
   ms.date: 03/22/2026
 
