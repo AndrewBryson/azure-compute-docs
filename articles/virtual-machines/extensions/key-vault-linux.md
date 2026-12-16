@@ -2,13 +2,13 @@
 title: Azure Key Vault virtual machine extension for Linux
 description: Learn how to deploy an agent for automatic refresh of Azure Key Vault certificates on virtual machines by using a VM extension.
 services: virtual-machines
-author: msmbaldwin
+author: GabstaMSFT
 ms.service: azure-virtual-machines
 ms.subservice: extensions
 ms.collection: linux
 ms.topic: how-to
 ms.date: 10/13/2026
-ms.author: mbaldwin
+ms.author: gabsta
 ms.custom: devx-track-azurepowershell, devx-track-azurecli, linux-related-content
 ai-usage: ai-assisted
 # Customer intent: As a system administrator managing Linux virtual machines, I want to deploy the Key Vault VM extension so that I can automate the refresh of certificates stored in Azure Key Vault and ensure seamless certificate management.
